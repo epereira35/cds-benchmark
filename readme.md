@@ -1,5 +1,5 @@
 ## Program summary
-I have implemented N body simulation in python, c++, rust and java. N-Body sim uses lots of computation which is ideal for testing raw speed and efficiency.
+I have implemented N body simulation in python, c++, rust and java. The sim runs 100M iterations making it highly computational which is ideal for testing raw speed and efficiency.
 
 ## Performance Comparison
 
@@ -41,16 +41,16 @@ I have implemented N body simulation in python, c++, rust and java. N-Body sim u
 ---
 
 # Multi Processing Benchmark:
-Done using prime number calculation using multithreading
+Done using prime number calculation(1 to 100M) using multithreading
 
 ## Multithreading Performance Observations
 
-| Language | Primes Found | Execution Time (s) | CPU Time (s) | Peak Memory Usage |
-|----------|--------------|--------------------|--------------|-------------------|
-| C++      | 5,761,455    | 4.492              | 54.485       | 3 MB              |
-| Rust     | 5,761,455    | 4.495              | 54.770       | 2 MB              |
-| Java     | 5,761,455    | 4.557              | -            | 1.71 MB           |
-| Python   | 5,761,455    | 197.331            | -            | 13.41 MB          |
+| Language | Execution Time (s) | CPU Time (s) | Peak Memory Usage |
+|----------|--------------------|--------------|-------------------|
+| C++      | 4.492              | 54.485       | 3 MB              |
+| Rust     | 4.495              | 54.770       | 2 MB              |
+| Java     | 4.557              | -            | 1.71 MB           |
+| Python   | 197.331            | -            | 13.41 MB          |
 
 - C++, Rust and Java show best multithreading performance.
 - Python’s multiprocessing version is significantly slower due to overhead, despite parallelism.
